@@ -18,7 +18,7 @@ export function Header({ person }: HeaderProps) {
       </div>
       <div className="shrink-0">
         <Image
-          src="/images/portrait.svg"
+          src="/images/portrait.jpg"
           alt={`Portrait of ${fullName}`}
           width={146}
           height={162}
