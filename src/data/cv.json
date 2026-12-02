@@ -5,7 +5,7 @@
       "given": "T. Michael"
     },
     "tagline": "Principal Software Engineer",
-    "website": "http://www.tmkeesey.net",
+    "website": "https://www.tmkeesey.net",
     "email": "keesey@gmail.com",
     "address": {
       "locality": "Los Angeles",
@@ -182,7 +182,7 @@
         },
         {
           "name": "API Documentation",
-          "url": "http://api-docs.phylopic.org/"
+          "url": "https://api-docs.phylopic.org/"
         }
       ],
       "technologies": [
@@ -267,7 +267,7 @@
     {
       "name": "International Society for Phylogenetic Nomenclature",
       "title": "Webmaster",
-      "url": "http://phylonames.org/"
+      "url": "https://www.phylonames.org/"
     }
   ],
   "education": [
@@ -282,7 +282,7 @@
     {
       "title": "LinkedIn",
       "type": "social media account",
-      "url": "http://www.linkedin.com/in/tmkeesey"
+      "url": "https://www.linkedin.com/in/tmkeesey"
     },
     {
       "title": "GitHub",
@@ -302,7 +302,7 @@
     {
       "title": "<em>Art</em>",
       "type": "image collection",
-      "url": "http://www.flickr.com/photos/keesey/collections/72157600607365272"
+      "url": "https://www.flickr.com/photos/keesey/collections/72157600607365272"
     }
   ]
 }
